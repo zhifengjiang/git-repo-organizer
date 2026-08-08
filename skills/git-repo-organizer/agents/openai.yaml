@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git 仓库整理"
+  short_description: "盘点分支与 Worktree，安全提交、合并、清理并同步远端"
+  default_prompt: "Use $git-repo-organizer to audit this Git repository and safely organize branches, worktrees, commits, merges, cleanup, and remote synchronization."
